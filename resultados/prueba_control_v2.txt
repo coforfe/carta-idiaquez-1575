@@ -1,0 +1,8 @@
+# Test 1 (resultados/protocolo.md), copy v2
+Model: letter trigrams, add-one, trained on 16058 letters of 4 readings (CartaOviedo1571, CartaRoma1573, CartaGandia1575, CartaOlivares1585).
+M1, share of groups with a value in the key: 0.861 (590 of 685)
+M2, real key: -2.843
+M2, 200 shuffled keys (seed 1575): median -3.088, max -2.875
+M2, real key on the copy with the groups in shuffled order: -3.167
+M2, positive control (the key on Zúñiga's letter of 2 Oct 1575): -2.928
+Result: PASSES (needs M2 > -2.875 and > -3.167, and M1 >= 0.5)

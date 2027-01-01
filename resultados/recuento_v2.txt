@@ -1,0 +1,3 @@
+# Word count, copy v2. 324 words (27 not read).
+(a) strict, key as published: sure 225 (69.4 %); does not match 6; doubtful copy 3; hole 63; not read 27
+(b) with the key's rule, three values of the Paris table and 1x = V.m.: sure 265 (81.8 %); does not match 19; doubtful copy 5; hole 8; not read 27
