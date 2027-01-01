@@ -17,7 +17,8 @@ def norma(t):
     t = t.replace('v', 'u').replace('y', 'i').replace('h', '').replace('ss', 's')
     return re.sub(r'm(?=[bp])', 'n', t)
 K = aplicar.clave(); KB = dict(K); KB.update({k: v for k, v in {**REGLA, **TABLA, **NUEVO}.items() if K.get(k) is None})
-uds = [l.split('\t') for l in (R / 'transcripcion/palabras.tsv').read_text(encoding='utf-8').splitlines() if l and not l.startswith('# ')]
+PAL = R / f'transcripcion/palabras_{VER}.tsv' if (R / f'transcripcion/palabras_{VER}.tsv').exists() else R / 'transcripcion/palabras.tsv'
+uds = [l.split('\t') for l in PAL.read_text(encoding='utf-8').splitlines() if l and not l.startswith('# ')]
 copia = [t for _, g in aplicar.lineas() for t in g]
 seq = [t for g, _ in uds for t in g.split()]
 assert seq == copia, next((i, a, b) for i, (a, b) in enumerate(zip(seq, copia)) if a != b)

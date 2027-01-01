@@ -13,8 +13,8 @@
 | **Key** | The key of Diego de Zúñiga's letter of 3 October 1575, from Paris (Cyphersolver, `targets/zuniga1575`), unchanged |
 | **Groups copied** | 685, in 24 lines and 3 lines of postscript |
 | **Words** | 324 (27 not read) |
-| **Sure with the key as published** | 225 (69.4%) |
-| **With the key's rule and `1x` = V.m.** | 265 (81.8%) |
+| **Sure with the key as published** (copy v3) | 228 (70.4%) |
+| **With the key's rule and `1x` = V.m.** (copy v3) | 268 (82.7%) |
 | **Cyphersolver notice** | [#5959](https://github.com/dbourdeau/cyphersolver/issues/5959) |
 
 ## What it says
@@ -55,10 +55,10 @@ Reading with the key; words in brackets are not given by it. «[—]» is a grou
   - Control test (`resultados/prueba_control_v2.txt`): 86.1% of the groups have a value in the key.
   - Likeness to Spanish of the period, as log-probability per letter (closer to zero is better): −2.843. Best of 200 shuffled keys: −2.875; median: −3.088. Groups in shuffled order: −3.167.
   - It passes, but **by a small margin**: the real key is only 0.032 above the best of the 200 shuffled keys (−2.843 against −2.875). This test alone would not be enough to accept the key. The stronger evidence is that the output is running Spanish: «han tomado la Especie y Portovenere», «mientras tractamos del acomodamiento», «suplico a V.m. me avise cómo lo havrá él recibido».
-- Whole-word count (`resultados/recuento_v2.txt`): 225 of 324 words sure with the key as published (69.4%).
+- Whole-word count (`resultados/recuento_v3.txt`): 228 of 324 words sure with the key as published (70.4%). With copy v2 it was 225; v3 reads three more *los* (see below). With v3 the control test still passes: −2.837 against −2.876 for the best shuffled key (`resultados/prueba_control_v3.txt`).
 
 **Inferred** (with the reason):
-- 40 more words (265, 81.8%) come out with three additions:
+- 40 more words (268, 82.7%) come out with three additions:
   - the key's own published rule: the sign gives the consonant, the mark the vowel; a stroke across adds r, a stroke below adds l; two dots make a null. This gives, for example, `h` = y, `f` = v, `n'` = ba;
   - three values of the Paris table (`i` = zi, `go` = qual, `o.`);
   - `1x` = V.m. It was proposed from lines 01-18 and checked in the lines set aside, where it fits all 5 cases (`resultados/reserva.md`).
@@ -66,14 +66,17 @@ Reading with the key; words in brackets are not given by it. «[—]» is a grou
 - The numbers with a bar are code words that the published key does not have: 15, 71, 78, 80, 83 with a 2 above, 92, 93, 94.
 - 19 words do not match letter for letter.
   - Some are slips of the encipherer or of our copy: *partos* for *partes*, *levntada*, *diligenca*, *travijos*.
-  - Others are signs that seem to mean something else here. A lone `v` looks like "o" (*desseo, medio, correo*). `o-'` after *de* looks like "más" (*demás*, twice).
+  - Others are signs that seem to mean something else here. We looked at them again on the image on 1 January 2027, as asked in [issue #5959](https://github.com/dbourdeau/cyphersolver/issues/5959):
+  - **`pb` = *los*.** All three times, the stem of the p ends in a stroke that crosses it below. It is the key's `p_b`, which already means *los*. Copy v3 corrects it (`transcripcion/decisiones_v3.tsv`), and three more words are read.
+  - **The sign of *demás*.** We had copied it `o-'`, but it is a plain o with a separate stroke above. It lacks the horizontal bar of the sigma-like o that `o-'` has (compare "Es o-'", *Juan*, line 22). Copy v3 writes it `o'`. The key has no `o'`, so *demás* (twice) stays a gap. From the sense it would be *mas*, like `M'` in the key.
+  - **Lone `v`** (*desseo, medio, correo*). It has a long stroke coming in from the left and no loop at the top; `v+` and `v'` do have the loop. It may be another sign. From the sense it is *o* all three times, at the end of a word, but no passage of the time supports it. It does not occur in Zúñiga's letter, where *o* is `13`. These stay gaps.
 
 **NOT VERIFIED:**
 - We have seen the taking of Portovenere itself only in the letter. The rest fits the [Dizionario Biografico of Treccani](https://www.treccani.it/enciclopedia/giovanni-andrea-doria_%28Dizionario-Biografico%29/), consulted on 1 January 2027: the old nobles opened the war at Finale on 12 September 1575, under Juan Andrea Doria, and occupied the eastern coast; Doria reached the gulf of La Spezia with his galleys. It also says that the old nobles hired infantry dismissed by the governor of Milan, which may explain the passage on the people “que estava en Lombardía levantada” (inferred).
 - The 27 words not read, and the meaning of the code numbers.
 - There is no decipherment of the time to compare with.
-- Whether the letter was printed. A. Pacini (ed.), *Fonti spagnole sulla crisi genovese del 1575* (Genoa, Società Ligure di Storia Patria, 2020), brings together Spanish sources on this crisis and may include it. We could not see the book or its index (web search, 1 January 2027).
-- Cyphersolver counts **260 of 325 (80.0%)** ([issue #5959](https://github.com/dbourdeau/cyphersolver/issues/5959)). It treats the six "1x" = V.m. as gaps, because they come from the sense, and counts "nobles y" as two words.
+- **Not printed in Pacini.** A. Pacini (ed.), *Fonti spagnole sulla crisi genovese del 1575* (Genoa, Società Ligure di Storia Patria, 2020), does not include this letter. The London thread of this same work checked it on 1 January 2027, reading both volumes online ([vol. 1 on Zenodo](https://zenodo.org/records/14530389), CC BY 4.0; both at storiapatriagenova.it, *Fonti* XXX). The only Genoa item of 20 September 1575 there is no. 185 (Morone to Don John of Austria, Estado 1067, f. 100). "1405, f. 119" does not appear.
+- Cyphersolver counts **260 of 325 (80.0%)** with copy v2 ([issue #5959](https://github.com/dbourdeau/cyphersolver/issues/5959)). It treats the six "1x" = V.m. as gaps, because they come from the sense, and counts "nobles y" as two words. With v3 and the same rule it would be 263 of 325 (80.9%), by our count.
 - No person trained in palaeography has checked the copy or the reading.
 
 ## The key and how it was applied
@@ -92,12 +95,12 @@ Steps:
 1. Protocol written before any key was applied (`resultados/protocolo.md`, commit d8ec3a2).
 2. Signs copied by shape in the notation of the Paris letter (`transcripcion/cifra_v1.txt`, commit 8980ec2). **The copy is not blind**: the copyist knew the Paris key.
 3. The key applied unchanged.
-4. Six signs corrected after looking at the image again, by shape (`transcripcion/decisiones_v2.tsv`).
+4. Six signs corrected after looking at the image again, by shape (`transcripcion/decisiones_v2.tsv`). Then five more (copy v3, `transcripcion/decisiones_v3.tsv`), as asked in issue #5959.
 5. Count.
 
 ## Files
-- `transcripcion/`: copies v1 and v2, notation, decisions, word list.
-- `analisis/`: `aplicar.py`, `prueba_control.py`, `corregir.py`, `recuento.py`. Run with `python3 -I analisis/<script>.py . v2`.
+- `transcripcion/`: copies v1, v2 and v3, notation, decisions, word lists (`palabras.tsv` for v2, `palabras_v3.tsv` for v3).
+- `analisis/`: `aplicar.py`, `prueba_control.py`, `corregir.py`, `recuento.py`. Run with `python3 -I analisis/<script>.py . v3` (or `v2`).
   - The key (`cs_key.tsv`) and the control letter are not in this repository. They are in Cyphersolver, commit 9576ca9 (see `datos/PROCEDENCIA.md`).
 - `resultados/`: protocol, outputs, control test, count, reserve.
 - No image was downloaded: everything was viewed in the PARES viewer.

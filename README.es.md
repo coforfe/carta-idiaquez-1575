@@ -13,8 +13,8 @@
 | **Clave** | La de la carta de Diego de Zúñiga del 3 de octubre de 1575, de París (Cyphersolver, `targets/zuniga1575`), usada sin cambios |
 | **Grupos copiados** | 685, en 24 renglones y 3 de posdata |
 | **Palabras** | 324 (27 sin leer) |
-| **Seguras con la clave publicada** | 225 (69,4 %) |
-| **Con la regla de la clave y «1x» = V.m.** | 265 (81,8 %) |
+| **Seguras con la clave publicada** (copia v3) | 228 (70,4 %) |
+| **Con la regla de la clave y «1x» = V.m.** (copia v3) | 268 (82,7 %) |
 | **Aviso en Cyphersolver** | [#5959](https://github.com/dbourdeau/cyphersolver/issues/5959) |
 
 ## Lo que dice
@@ -46,21 +46,24 @@ Lectura con la clave; entre corchetes, lo que no sale de ella. «[—]» es un g
 - La clave de la carta de Zúñiga de 1575, tal como está publicada, lee esta carta.
   - Prueba de control (`resultados/prueba_control_v2.txt`): 86,1 % de los grupos tienen valor en la clave. El parecido con el castellano de la época, medido en log-probabilidad por letra (más cerca de cero es mejor), es −2,843. Con 200 claves barajadas, el mejor resultado es −2,875 y la mediana −3,088. Con los grupos desordenados, −3,167.
   - Pasa, pero **con poco margen**: la clave real queda solo 0,032 por encima de la mejor de las 200 barajadas (−2,843 frente a −2,875). Esta prueba sola no bastaría para dar la clave por buena. Lo que más pesa es que sale castellano de corrido: «han tomado la Especie y Portovenere», «mientras tractamos del acomodamiento», «suplico a V.m. me avise cómo lo havrá él recibido».
-- Recuento por palabras enteras (`resultados/recuento_v2.txt`): 225 de 324 palabras seguras con la clave publicada (69,4 %).
+- Recuento por palabras enteras (`resultados/recuento_v3.txt`): 228 de 324 palabras seguras con la clave publicada (70,4 %). Con la copia v2 eran 225; la v3 lee tres *los* más (ver abajo). Con la v3 la prueba de control sigue pasando: −2,837 frente a −2,876 de la mejor barajada (`resultados/prueba_control_v3.txt`).
 
 **Inferido** (con su motivo):
-- 40 palabras más (265, el 81,8 %) salen con la regla publicada de la propia clave, con tres valores de la tabla de París y con «1x» = V.m. La regla es: el signo da la consonante, la marca da la vocal, una raya que cruza añade r, una raya debajo añade l y dos puntos anulan el signo. Los tres valores son `i` = zi, `go` = qual y `o.`. Así salen, por ejemplo, `h` = y, `f` = v y `n'` = ba.
+- 40 palabras más (268, el 82,7 %) salen con la regla publicada de la propia clave, con tres valores de la tabla de París y con «1x» = V.m. La regla es: el signo da la consonante, la marca da la vocal, una raya que cruza añade r, una raya debajo añade l y dos puntos anulan el signo. Los tres valores son `i` = zi, `go` = qual y `o.`. Así salen, por ejemplo, `h` = y, `f` = v y `n'` = ba.
   - «1x» se propuso con los renglones 01-18 y se comprobó en los apartados: encaja en los 5 casos (`resultados/reserva.md`).
 - `[67]` = don («del señor [67] Juan»). Solo sale en la parte apartada; no se cuenta.
 - Los números con raya encima son palabras del nomenclátor que la clave publicada no trae: 15, 71, 78, 80, 83 con un 2 encima, 92, 93 y 94.
-- 19 palabras no coinciden letra a letra. Unas son deslices del que cifró o de nuestra copia: *partos* por *partes*, *levntada*, *diligenca*, *travijos*. Otras son signos que aquí parecen valer otra cosa: `v` sola parece «o» (*desseo, medio, correo*); `o-'` tras *de* parece «más» (*demás*, dos veces).
+- 19 palabras no coinciden letra a letra. Unas son deslices del que cifró o de nuestra copia: *partos* por *partes*, *levntada*, *diligenca*, *travijos*. Otras son signos que aquí parecen valer otra cosa. Los volvimos a mirar en la imagen el 1-1-2027, a petición del [aviso #5959](https://github.com/dbourdeau/cyphersolver/issues/5959):
+  - **`pb` = *los*.** Las tres veces, el palo de la p acaba en una raya que lo cruza por debajo. Es el `p_b` de la clave, que ya vale *los*. La copia v3 lo corrige (`transcripcion/decisiones_v3.tsv`), y así se leen tres palabras más.
+  - **El signo de *demás*.** Lo habíamos copiado `o-'`, pero es una o lisa con una raya suelta encima, sin la barra horizontal de la o en forma de sigma que tiene `o-'` (compárese «Es o-'», *Juan*, renglón 22). La v3 lo copia `o'`. La clave no trae `o'`, así que *demás* (dos veces) sigue como hueco. Por el sentido valdría *mas*, como `M'` en la clave.
+  - **`v` sola** (*desseo, medio, correo*). Tiene un trazo largo que entra por la izquierda y no lleva lazo arriba; `v+` y `v'` sí lo llevan. Puede ser otro signo. Por el sentido vale *o* las tres veces, a final de palabra, pero ningún pasaje de la época lo apoya: en la carta de Zúñiga no sale, y allí la *o* es el `13`. Siguen como huecos.
 
 **NO VERIFICADO:**
 - La toma concreta de Portovenere solo la hemos visto en la carta. Lo demás encaja con el [Dizionario Biografico de Treccani](https://www.treccani.it/enciclopedia/giovanni-andrea-doria_%28Dizionario-Biografico%29/), consultado el 1-1-2027: los nobles viejos abrieron la guerra en Finale el 12 de septiembre de 1575, con Juan Andrea Doria al mando, y ocuparon la costa de Levante; Doria llegó con sus galeras al golfo de La Spezia. También cuenta que los viejos contrataron infantería que el gobernador de Milán había licenciado, lo que puede explicar el pasaje de la gente «que estava en Lombardía levantada» (inferido).
 - Las 27 palabras sin leer, y qué son los números del nomenclátor.
 - No hay descifrado de la época con el que comparar.
-- Si la carta se imprimió. A. Pacini (ed.), *Fonti spagnole sulla crisi genovese del 1575* (Génova, Società Ligure di Storia Patria, 2020), reúne fuentes españolas de esta crisis y podría traerla. No hemos podido ver el libro ni su índice (búsqueda en la red, 1-1-2027).
-- Cyphersolver cuenta **260 de 325 (80,0 %)** ([aviso #5959](https://github.com/dbourdeau/cyphersolver/issues/5959)). Da como huecos las seis «1x» = V.m., porque salen del sentido, y cuenta «nobles y» como dos palabras.
+- **No está impresa en Pacini.** A. Pacini (ed.), *Fonti spagnole sulla crisi genovese del 1575* (Génova, Società Ligure di Storia Patria, 2020), no trae esta carta. Lo comprobó el 1-1-2027 el hilo de Londres de este mismo trabajo, leyendo los dos volúmenes en línea ([vol. 1 en Zenodo](https://zenodo.org/records/14530389), CC BY 4.0; los dos en storiapatriagenova.it, *Fonti* XXX). La única pieza de Génova del 20 de septiembre de 1575 que trae es la n.º 185 (Morone a don Juan de Austria, Estado 1067, f. 100). «1405, f. 119» no aparece.
+- Cyphersolver cuenta **260 de 325 (80,0 %)** con la copia v2 ([aviso #5959](https://github.com/dbourdeau/cyphersolver/issues/5959)). Da como huecos las seis «1x» = V.m., porque salen del sentido, y cuenta «nobles y» como dos palabras. Con la v3 y esa misma regla serían 263 de 325 (80,9 %), según nuestra cuenta.
 - Nadie con formación en paleografía ha revisado la copia ni la lectura.
 
 ## La clave y cómo se aplicó
@@ -79,12 +82,12 @@ Pasos:
 1. Escribir el protocolo antes de aplicar ninguna clave (`resultados/protocolo.md`, commit d8ec3a2).
 2. Copiar los signos por su forma, en la notación de la carta de París (`transcripcion/cifra_v1.txt`, commit 8980ec2). **No es una copia a ciegas**: quien copiaba conocía la clave de París.
 3. Aplicar la clave sin cambios.
-4. Corregir 6 signos volviendo a mirar la imagen, por la forma (`transcripcion/decisiones_v2.tsv`).
+4. Corregir 6 signos volviendo a mirar la imagen, por la forma (`transcripcion/decisiones_v2.tsv`). Después, 5 más (copia v3, `transcripcion/decisiones_v3.tsv`), a petición del aviso #5959.
 5. Contar.
 
 ## Archivos
-- `transcripcion/`: copias v1 y v2, notación, decisiones y reparto en palabras.
-- `analisis/`: `aplicar.py`, `prueba_control.py`, `corregir.py` y `recuento.py`. Se ejecutan con `python3 -I analisis/<programa>.py . v2`. La clave (`cs_key.tsv`) y la carta de control no van en el repositorio: están en Cyphersolver, commit 9576ca9 (ver `datos/PROCEDENCIA.md`).
+- `transcripcion/`: copias v1, v2 y v3, notación, decisiones y reparto en palabras (`palabras.tsv` para la v2, `palabras_v3.tsv` para la v3).
+- `analisis/`: `aplicar.py`, `prueba_control.py`, `corregir.py` y `recuento.py`. Se ejecutan con `python3 -I analisis/<programa>.py . v3` (o `v2`). La clave (`cs_key.tsv`) y la carta de control no van en el repositorio: están en Cyphersolver, commit 9576ca9 (ver `datos/PROCEDENCIA.md`).
 - `resultados/`: protocolo, salidas, prueba de control, recuento y parte apartada.
 - No se ha descargado ninguna imagen: todo se ha mirado en el visor de PARES.
 
