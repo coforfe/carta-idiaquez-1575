@@ -45,7 +45,7 @@ Lectura con la clave; entre corchetes, lo que no sale de ella. «[—]» es un g
 - La imagen 1 tiene 24 renglones de cifra, la fecha en claro (con «Paris» tachado y «genoua» encima) y 3 renglones más de cifra. Al dorso dice: «Copia de carta que don Ju.º de Idiaq[ue]z escrivio a don Diego de Çuñiga… De Genova a 20 de sept.e 1575». No lleva descifrado.
 - La clave de la carta de Zúñiga de 1575, tal como está publicada, lee esta carta.
   - Prueba de control (`resultados/prueba_control_v2.txt`): 86,1 % de los grupos tienen valor en la clave. El parecido con el castellano de la época, medido en log-probabilidad por letra (más cerca de cero es mejor), es −2,843. Con 200 claves barajadas, el mejor resultado es −2,875 y la mediana −3,088. Con los grupos desordenados, −3,167.
-  - Pasa, pero **con poco margen**. Lo que más pesa es que sale castellano de corrido: «han tomado la Especie y Portovenere», «mientras tractamos del acomodamiento», «suplico a V.m. me avise cómo lo havrá él recibido».
+  - Pasa, pero **con poco margen**: la clave real queda solo 0,032 por encima de la mejor de las 200 barajadas (−2,843 frente a −2,875). Esta prueba sola no bastaría para dar la clave por buena. Lo que más pesa es que sale castellano de corrido: «han tomado la Especie y Portovenere», «mientras tractamos del acomodamiento», «suplico a V.m. me avise cómo lo havrá él recibido».
 - Recuento por palabras enteras (`resultados/recuento_v2.txt`): 225 de 324 palabras seguras con la clave publicada (69,4 %).
 
 **Inferido** (con su motivo):
@@ -59,6 +59,8 @@ Lectura con la clave; entre corchetes, lo que no sale de ella. «[—]» es un g
 - La toma concreta de Portovenere solo la hemos visto en la carta. Lo demás encaja con el [Dizionario Biografico de Treccani](https://www.treccani.it/enciclopedia/giovanni-andrea-doria_%28Dizionario-Biografico%29/), consultado el 1-1-2027: los nobles viejos abrieron la guerra en Finale el 12 de septiembre de 1575, con Juan Andrea Doria al mando, y ocuparon la costa de Levante; Doria llegó con sus galeras al golfo de La Spezia. También cuenta que los viejos contrataron infantería que el gobernador de Milán había licenciado, lo que puede explicar el pasaje de la gente «que estava en Lombardía levantada» (inferido).
 - Las 27 palabras sin leer, y qué son los números del nomenclátor.
 - No hay descifrado de la época con el que comparar.
+- Si la carta se imprimió. A. Pacini (ed.), *Fonti spagnole sulla crisi genovese del 1575* (Génova, Società Ligure di Storia Patria, 2020), reúne fuentes españolas de esta crisis y podría traerla. No hemos podido ver el libro ni su índice (búsqueda en la red, 1-1-2027).
+- Cyphersolver cuenta **260 de 325 (80,0 %)** ([aviso #5959](https://github.com/dbourdeau/cyphersolver/issues/5959)). Da como huecos las seis «1x» = V.m., porque salen del sentido, y cuenta «nobles y» como dos palabras.
 - Nadie con formación en paleografía ha revisado la copia ni la lectura.
 
 ## La clave y cómo se aplicó

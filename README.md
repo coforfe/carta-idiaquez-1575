@@ -54,7 +54,7 @@ Reading with the key; words in brackets are not given by it. «[—]» is a grou
 - The key of Zúñiga's 1575 letter, as published, reads this letter.
   - Control test (`resultados/prueba_control_v2.txt`): 86.1% of the groups have a value in the key.
   - Likeness to Spanish of the period, as log-probability per letter (closer to zero is better): −2.843. Best of 200 shuffled keys: −2.875; median: −3.088. Groups in shuffled order: −3.167.
-  - It passes, but **by a small margin**. The stronger evidence is that the output is running Spanish: «han tomado la Especie y Portovenere», «mientras tractamos del acomodamiento», «suplico a V.m. me avise cómo lo havrá él recibido».
+  - It passes, but **by a small margin**: the real key is only 0.032 above the best of the 200 shuffled keys (−2.843 against −2.875). This test alone would not be enough to accept the key. The stronger evidence is that the output is running Spanish: «han tomado la Especie y Portovenere», «mientras tractamos del acomodamiento», «suplico a V.m. me avise cómo lo havrá él recibido».
 - Whole-word count (`resultados/recuento_v2.txt`): 225 of 324 words sure with the key as published (69.4%).
 
 **Inferred** (with the reason):
@@ -72,6 +72,8 @@ Reading with the key; words in brackets are not given by it. «[—]» is a grou
 - We have seen the taking of Portovenere itself only in the letter. The rest fits the [Dizionario Biografico of Treccani](https://www.treccani.it/enciclopedia/giovanni-andrea-doria_%28Dizionario-Biografico%29/), consulted on 1 January 2027: the old nobles opened the war at Finale on 12 September 1575, under Juan Andrea Doria, and occupied the eastern coast; Doria reached the gulf of La Spezia with his galleys. It also says that the old nobles hired infantry dismissed by the governor of Milan, which may explain the passage on the people “que estava en Lombardía levantada” (inferred).
 - The 27 words not read, and the meaning of the code numbers.
 - There is no decipherment of the time to compare with.
+- Whether the letter was printed. A. Pacini (ed.), *Fonti spagnole sulla crisi genovese del 1575* (Genoa, Società Ligure di Storia Patria, 2020), brings together Spanish sources on this crisis and may include it. We could not see the book or its index (web search, 1 January 2027).
+- Cyphersolver counts **260 of 325 (80.0%)** ([issue #5959](https://github.com/dbourdeau/cyphersolver/issues/5959)). It treats the six "1x" = V.m. as gaps, because they come from the sense, and counts "nobles y" as two words.
 - No person trained in palaeography has checked the copy or the reading.
 
 ## The key and how it was applied
