@@ -4,6 +4,8 @@
 
 [English](README.md)
 
+**Forma parte de la serie [Cartas en cifra](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1575-idiaquez).**
+
 | | |
 |:--|:--|
 | **Pieza** | EST,LEG,1405,119, [PARES 3661947](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3661947): «Copia de carta cifrada de Juan de Idiáquez Olazábal, embajador de España en Génova, a Diego de Zúñiga», 1575-09-20 |
@@ -54,7 +56,7 @@ Lectura con la clave; entre corchetes, lo que no sale de ella. «[—]» es un g
 - 19 palabras no coinciden letra a letra. Unas son deslices del que cifró o de nuestra copia: *partos* por *partes*, *levntada*, *diligenca*, *travijos*. Otras son signos que aquí parecen valer otra cosa: `v` sola parece «o» (*desseo, medio, correo*); `o-'` tras *de* parece «más» (*demás*, dos veces).
 
 **NO VERIFICADO:**
-- Que los de fuera tomaran La Spezia y Portovenere lo dice la carta. No lo hemos cotejado con otra fuente.
+- La toma concreta de Portovenere solo la hemos visto en la carta. Lo demás encaja con el [Dizionario Biografico de Treccani](https://www.treccani.it/enciclopedia/giovanni-andrea-doria_%28Dizionario-Biografico%29/), consultado el 1-1-2027: los nobles viejos abrieron la guerra en Finale el 12 de septiembre de 1575, con Juan Andrea Doria al mando, y ocuparon la costa de Levante; Doria llegó con sus galeras al golfo de La Spezia. También cuenta que los viejos contrataron infantería que el gobernador de Milán había licenciado, lo que puede explicar el pasaje de la gente «que estava en Lombardía levantada» (inferido).
 - Las 27 palabras sin leer, y qué son los números del nomenclátor.
 - No hay descifrado de la época con el que comparar.
 - Nadie con formación en paleografía ha revisado la copia ni la lectura.

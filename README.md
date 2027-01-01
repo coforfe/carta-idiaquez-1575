@@ -4,6 +4,8 @@
 
 [Español](README.es.md)
 
+**Part of the series [Letters in cipher](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1575-idiaquez).**
+
 | | |
 |:--|:--|
 | **Item** | EST,LEG,1405,119, [PARES 3661947](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3661947): «Copia de carta cifrada de Juan de Idiáquez Olazábal, embajador de España en Génova, a Diego de Zúñiga», 1575-09-20 |
@@ -67,7 +69,7 @@ Reading with the key; words in brackets are not given by it. «[—]» is a grou
   - Others are signs that seem to mean something else here. A lone `v` looks like "o" (*desseo, medio, correo*). `o-'` after *de* looks like "más" (*demás*, twice).
 
 **NOT VERIFIED:**
-- That those outside took La Spezia and Portovenere is what the letter says. We have not checked it in another source.
+- We have seen the taking of Portovenere itself only in the letter. The rest fits the [Dizionario Biografico of Treccani](https://www.treccani.it/enciclopedia/giovanni-andrea-doria_%28Dizionario-Biografico%29/), consulted on 1 January 2027: the old nobles opened the war at Finale on 12 September 1575, under Juan Andrea Doria, and occupied the eastern coast; Doria reached the gulf of La Spezia with his galleys. It also says that the old nobles hired infantry dismissed by the governor of Milan, which may explain the passage on the people “que estava en Lombardía levantada” (inferred).
 - The 27 words not read, and the meaning of the code numbers.
 - There is no decipherment of the time to compare with.
 - No person trained in palaeography has checked the copy or the reading.
