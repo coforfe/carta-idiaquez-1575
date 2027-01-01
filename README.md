@@ -13,6 +13,7 @@
 | **Words** | 324 (27 not read) |
 | **Sure with the key as published** | 225 (69.4%) |
 | **With the key's rule and `1x` = V.m.** | 265 (81.8%) |
+| **Cyphersolver notice** | [#5959](https://github.com/dbourdeau/cyphersolver/issues/5959) |
 
 ## What it says
 

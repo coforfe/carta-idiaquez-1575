@@ -13,6 +13,7 @@
 | **Palabras** | 324 (27 sin leer) |
 | **Seguras con la clave publicada** | 225 (69,4 %) |
 | **Con la regla de la clave y «1x» = V.m.** | 265 (81,8 %) |
+| **Aviso en Cyphersolver** | [#5959](https://github.com/dbourdeau/cyphersolver/issues/5959) |
 
 ## Lo que dice
 
